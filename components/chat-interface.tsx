@@ -83,7 +83,7 @@ export function ChatInterface() {
     }
 
     return (
-        <div className="flex flex-col h-screen w-full bg-[#1e1e1e] text-[#d4d4d4] font-sans">
+        <div className="flex flex-col h-screen w-full bg-[#1e1e1e] text-[#d4d4d4] font-sans overflow-hidden">
             {/* Header */}
             <header className="h-[93.6px] shrink-0 border-b border-[#3e3e42] bg-[#252526] flex items-center px-6">
                 <div className="flex gap-3 items-center">
@@ -102,7 +102,7 @@ export function ChatInterface() {
             </header>
 
             {/* Chat Area */}
-            <ScrollArea className="flex-1 p-4">
+            <ScrollArea className="flex-1 p-4 min-h-0">
                 <div className="flex flex-col gap-4 max-w-3xl mx-auto py-4">
                     {messages.map((message) => (
                         <div
